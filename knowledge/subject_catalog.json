@@ -1,0 +1,53 @@
+{
+  "Art_Practice": [
+    {
+      "id": "vocal_breathing",
+      "name": "성악·호흡과 발성 수련",
+      "focus": "신체 감각 통제, 호흡 압력과 공명 조율, 텍스트의 감정적 서사 표현"
+    },
+    {
+      "id": "observational_drawing",
+      "name": "관찰 드로잉과 공간 크로키",
+      "focus": "대상의 본질적 형태 포착, 지우개 없는 선의 결단력, 시지각 훈련"
+    },
+    {
+      "id": "classical_essay",
+      "name": "고전 필사와 사유 에세이 창작",
+      "focus": "AI 문장력을 배제한 자기만의 문체 구축, 내면 감각의 언어화"
+    }
+  ],
+  "Science_Principles": [
+    {
+      "id": "first_principles_physics",
+      "name": "물리학·공학 기반 제1원리 사고",
+      "focus": "관습을 걷어내고 물리적·에너지적 기초 원리에서 문제를 재구성하는 사고법"
+    },
+    {
+      "id": "cognitive_neuroscience",
+      "name": "인지과학과 인간의 의사결정 한계",
+      "focus": "뇌의 보상 회로, 주의력 메커니즘, 인지편향 극복 및 메타인지 훈련"
+    },
+    {
+      "id": "complex_systems",
+      "name": "복잡계 이론과 기술 진화 패턴",
+      "focus": "비선형적 변화, 창발성, Post-AI 시대 시스템의 리스크와 기회 분석"
+    }
+  ],
+  "Economics_Value": [
+    {
+      "id": "macro_tech_cycles",
+      "name": "거시경제와 기술 패권 사이클",
+      "focus": "자본의 이동, 금리·인플레이션 구조, 기술 혁신이 부의 지도를 바꾸는 원리"
+    },
+    {
+      "id": "behavioral_brand_econ",
+      "name": "행동경제학과 프리미엄 가치 설계",
+      "focus": "효용을 넘어선 희소성, 취향과 서사가 시장 가격과 해자(Moat)를 만드는 구조"
+    },
+    {
+      "id": "game_theory_strategy",
+      "name": "게임이론과 자율적 비즈니스 모델",
+      "focus": "인센티브 설계, 협상과 전략적 선택, 1인 또는 소수 정예의 자생적 수익 구조"
+    }
+  ]
+}
